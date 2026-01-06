@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function turnOn() {
+            document.getElementById("demo").innerHTML = "hihi xdr";
+            document.getElementById("myImage").src = "img/小狗.png";
+        }
+        function turnOff() {
+            document.getElementById("demo").innerHTML = "This is dyx";
+            document.getElementById("myImage").src = "img/漫画.png";
+        }
+    </script>
+    <h2>Hello Welcome to 岛屿星</h2>
+    <p id="demo">This is dyx</p>
+    <button onclick="turnOn()">开灯</button>
+    <img id="myImage" border="0" src="img/漫画.png" style="text-align: center;" width="400px" height="711px">
+    <button onclick="turnOff()">关灯</button>
+
+</body>
+
+</html>
